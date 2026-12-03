@@ -144,6 +144,42 @@
     opacity: 1;
 }
 
+/* ----------CARD 4------------ */
+
+#card4 {
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+#card4::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat;
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+
+    z-index: 1;
+}
+
+#card4 img,
+#card4 h1,
+#card4 p,
+#card4 div {
+    position: relative;
+    z-index: 2;
+}
+
+#card4:hover::before {
+    opacity: 1;
+}
+
 /* ===================================================================== */
 
 .cardsfx h3,
