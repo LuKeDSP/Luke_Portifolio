@@ -180,6 +180,216 @@
     opacity: 1;
 }
 
+/* ----------CARD 5------------ */
+
+#card5 img {
+    filter: brightness(0) invert(1);
+    width: 20%;
+    opacity: .7;
+}
+
+#card5 {
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+#card5::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+
+    z-index: 1;
+}
+
+#card5 img,
+#card5 h1,
+#card5 p,
+#card5 div {
+    position: relative;
+    z-index: 2;
+}
+
+#card5:hover::before {
+    opacity: 1;
+}
+
+/* ----------CARD 6------------ */
+
+#card6 img {
+    filter: brightness(0) invert(1);
+    width: 20%;
+    opacity: .7;
+}
+
+#card6 {
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+#card6::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+
+    z-index: 1;
+}
+
+#card6 img,
+#card6 h1,
+#card6 p,
+#card6 div {
+    position: relative;
+    z-index: 2;
+}
+
+#card6:hover::before {
+    opacity: 1;
+}
+
+/* ----------CARD 7------------ */
+
+#card7 img {
+    filter: brightness(0) invert(1);
+    width: 20%;
+    opacity: .7;
+}
+
+#card7 {
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+#card7::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+
+    z-index: 1;
+}
+
+#card7 img,
+#card7 h1,
+#card7 p,
+#card7 div {
+    position: relative;
+    z-index: 2;
+}
+
+#card7:hover::before {
+    opacity: 1;
+}
+
+/* ----------CARD 8------------ */
+
+#card8 img {
+    filter: brightness(0) invert(1);
+    width: 20%;
+    opacity: .7;
+}
+
+#card8 {
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+#card8::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+
+    z-index: 1;
+}
+
+#card8 img,
+#card8 h1,
+#card8 p,
+#card8 div {
+    position: relative;
+    z-index: 2;
+}
+
+#card8:hover::before {
+    opacity: 1;
+}
+
+/* ----------CARD 9------------ */
+
+#card9 img {
+    filter: brightness(0) invert(1);
+    width: 20%;
+    opacity: .7;
+}
+
+#card9 {
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+#card9::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
+
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+
+    z-index: 1;
+}
+
+#card9 img,
+#card9 h1,
+#card9 p,
+#card9 div {
+    position: relative;
+    z-index: 2;
+}
+
+#card9:hover::before {
+    opacity: 1;
+}
+
 /* ===================================================================== */
 
 .cardsfx h3,
