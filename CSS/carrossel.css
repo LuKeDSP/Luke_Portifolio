@@ -4,7 +4,7 @@
 
 .section-tag {
     display: block;
-    margin-bottom: 2rem;
+    margin: 2rem 2rem;
 
     font-size: 1rem;
     letter-spacing: .35rem;
@@ -71,7 +71,7 @@
 
     margin-top: 1rem;
 
-    animation: marquee 35s linear infinite;
+    animation: marquee 25s linear infinite;
 
     will-change: transform;
 }

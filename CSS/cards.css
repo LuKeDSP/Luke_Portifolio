@@ -1,3 +1,4 @@
+
 .projects {
     display: flex;
     flex-direction: column;
@@ -14,7 +15,7 @@
     margin: 2rem 2rem;
 }
 
-.cardsfx{
+.cardsfx {
     background-color: #1b1b1b;
     border-radius: 15px;
     min-height: 250px;
@@ -24,24 +25,34 @@
     flex-direction: column;
     color: white;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
     transition: transform 0.05s linear;
     transform-style: preserve-3d;
     will-change: transform;
     cursor: pointer;
     padding: 20px;
+
+    /* Sombra inicial suave */
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.10);
+}
+
+.cardsfx:hover {
+    scale: 1.05;
+    transition: scale 0.3s;
+
+    /* Sombra difusa e gradual */
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.12),
+        0 20px 60px rgba(0, 0, 0, 0.10);
 }
 
 .cardsfx img {
     width: 70%;
 }
 
-.cardsfx:hover {
-    scale: 1.05;
-    transition: scale 0.3s;
-    /* background-color: #252525; */
-}
 
 /* ======== ANIMAÇÃO DA IMAGEM APARECENDO NO FUNDO DO CARD ========== */
+
 
 /* ----------CARD 1------------ */
 
@@ -79,6 +90,7 @@
     opacity: 1;
 }
 
+
 /* ----------CARD 2------------ */
 
 #card2 {
@@ -114,6 +126,7 @@
 #card2:hover::before {
     opacity: 1;
 }
+
 
 /* ----------CARD 3------------ */
 
@@ -151,6 +164,7 @@
     opacity: 1;
 }
 
+
 /* ----------CARD 4------------ */
 
 #card4 {
@@ -187,6 +201,7 @@
     opacity: 1;
 }
 
+
 /* ----------CARD 5------------ */
 
 #card5 img {
@@ -209,8 +224,6 @@
     width: 100%;
     height: 100%;
 
-    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
-
     opacity: 0;
     transition: opacity 0.8s ease-in-out;
 
@@ -228,6 +241,7 @@
 #card5:hover::before {
     opacity: 1;
 }
+
 
 /* ----------CARD 6------------ */
 
@@ -251,8 +265,6 @@
     width: 100%;
     height: 100%;
 
-    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
-
     opacity: 0;
     transition: opacity 0.8s ease-in-out;
 
@@ -270,6 +282,7 @@
 #card6:hover::before {
     opacity: 1;
 }
+
 
 /* ----------CARD 7------------ */
 
@@ -293,8 +306,6 @@
     width: 100%;
     height: 100%;
 
-    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
-
     opacity: 0;
     transition: opacity 0.8s ease-in-out;
 
@@ -312,6 +323,7 @@
 #card7:hover::before {
     opacity: 1;
 }
+
 
 /* ----------CARD 8------------ */
 
@@ -335,8 +347,6 @@
     width: 100%;
     height: 100%;
 
-    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
-
     opacity: 0;
     transition: opacity 0.8s ease-in-out;
 
@@ -354,6 +364,7 @@
 #card8:hover::before {
     opacity: 1;
 }
+
 
 /* ----------CARD 9------------ */
 
@@ -377,8 +388,6 @@
     width: 100%;
     height: 100%;
 
-    /* background: url("../imgs/hover-aurimus.jpg") center/cover no-repeat; */
-
     opacity: 0;
     transition: opacity 0.8s ease-in-out;
 
@@ -397,10 +406,11 @@
     opacity: 1;
 }
 
+
 /* ===================================================================== */
 
 .cardsfx h3,
-.cardsfx p{
+.cardsfx p {
     transform: translateZ(30px);
 }
 
@@ -412,6 +422,7 @@
     opacity: .8;
 }
 
+
 @media (max-width: 768px) {
 
     main {
@@ -422,10 +433,11 @@
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
 @media (max-width: 480px) {
 
-        .cards {
-            grid-template-columns: 1fr;
-        }
-
+    .cards {
+        grid-template-columns: 1fr;
     }
+
+}
