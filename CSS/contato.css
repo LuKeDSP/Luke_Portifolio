@@ -39,7 +39,7 @@
     margin-top: 2rem;
     font-size: clamp(2rem, 5vw, 3rem);
     line-height: 1.1;
-    color: #fff;
+    color: #9c9c9c;
 }
 
 .contact p {
@@ -64,8 +64,8 @@
 }
 
 .socials a {
-    width: 70px;
-    height: 70px;
+    width: 6rem;
+    height: 6rem;
 
     display: flex;
     align-items: center;
@@ -116,8 +116,8 @@
 =================================== */
 
 .bticon {
-    width: 28px;
-    height: 28px;
+    width: 2.5rem;
+    height: 2.5rem;
 
     display: flex;
     align-items: center;

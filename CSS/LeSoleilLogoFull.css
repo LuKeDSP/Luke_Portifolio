@@ -1,7 +1,631 @@
-.logofull {
-    width: 100%;
-    background: #242424;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Chrome, Edge e Safari */
+::-webkit-scrollbar {
+    display: none;
+}
+
+/* Firefox */
+html {
+    scrollbar-width: none;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e3ddd6;
+    -ms-overflow-style: none;
+}
+
+main {
+    width: min(70%, 1200px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f7f3f0;
+    margin: 2rem 0;
     border-radius: 20px;
-    padding: 10rem 10rem;
-    margin-top: 2rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   LOGOTIPO
+========================= */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+}
+
+.lesoleillogo {
+    fill: #2b363e;
+}
+
+.logo-script {
+    font-family: var(--script);
+    font-size: 75px;
+    line-height: 0.55;
+    z-index: 2;
+    margin-bottom: 2px;
+}
+
+.logo-name {
+    font-family: var(--serif);
+    font-size: clamp(65px, 8vw, 118px);
+    font-weight: 400;
+    letter-spacing: -5px;
+    line-height: 0.95;
+}
+
+
+/* =========================
+   SECTION 01 - HERO
+========================= */
+
+.hero {
+    width: 100%;
+    padding: 3rem 3rem 6rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.hero-top a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.hero-top a:hover {
+    scale: 1.04;
+}
+
+.hero-info {
+    width: 7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e7d8c3;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+}
+
+.hero-info span {
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+.right {
+    font-size: 9px;
+    text-align: right;
+    line-height: 1.8;
+    
+}
+
+.hero-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.hero-line {
+    width: 15px;
+    height: 1px;
+    background: var(--text);
+    margin-top: 8px;
+}
+
+
+/* =========================
+   SECTION 02 - IMAGEM PRINCIPAL
+========================= */
+
+.image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #D8DCD5;
+}
+
+.main-image {
+    width: 100%;
+    height: 420px;
+}
+
+.image-caption {
+    width: 100%;
+    /* position: absolute; */
+    /* right: 8%; */
+    /* bottom: 15%; */
+    font-family: var(--sans);
+    font-size: 10px;
+    line-height: 1.9;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #26312F;
+}
+
+
+/* =========================
+   CONFIGURAÇÃO DAS SEÇÕES
+========================= */
+
+.section {
+    padding: 35px 5%;
+}
+
+.section-number {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-number span {
+    width: 15px;
+    height: 1px;
+    background: var(--text);
+}
+
+.section-title {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 19px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   SECTION 03 - CONCEITO
+========================= */
+
+.concept {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.concept-content {
+    max-width: 520px;
+}
+
+.concept-description {
+    font-family: var(--serif);
+    font-size: 15px;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+    max-width: 460px;
+}
+
+.concept-logo {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.concept-logo .logo-script {
+    font-size: 35px;
+}
+
+.concept-logo .logo-name {
+    font-size: 47px;
+    letter-spacing: -2px;
+}
+
+
+/* =========================
+   SECTION 04 - PALETA
+========================= */
+
+.palette {
+    width: 100%;
+    padding-top: 35px;
+    padding-bottom: 45px;
+}
+
+.colors {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* gap: 25px; */
+
+    margin-top: 25px;
+}
+
+.color-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.color-circle {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.color-sand {
+    background: #e7d8c3;
+}
+
+.color-blue {
+    background: #6aabc4;
+}
+
+.color-green {
+    background: #6bc197;
+}
+
+.color-white {
+    background: white;
+    /* border: 1px solid #E0DFD7; */
+}
+
+.color-name {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.color-code {
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 7px;
+}
+
+
+/* =========================
+   SECTION 05 - CONSTRUÇÃO
+========================= */
+
+.construction {
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.construction-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* gap: 50px; */
+    align-items: center;
+    margin-top: 20px;
+}
+
+.construction-item {
+    min-height: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.construction-guide {
+    width: 80%;
+    height: 110px;
+    border: 1px solid rgba(32, 42, 41, 0.10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* =========================
+   SECTION 06 - IMAGEM SECUNDÁRIA
+========================= */
+
+.secondary-image {
+    height: 300px;
+
+    background:
+        linear-gradient(135deg,
+            #D9D2C3,
+            #B4B8A7,
+            #E6D8BF);
+}
+
+.secondary-image .image-caption {
+    left: 5%;
+    right: auto;
+    color: #FFFFFF;
+}
+
+
+/* =========================
+   SECTION 07 - FOOTER
+========================= */
+
+.footer {
+    width: 100%;
+    padding: 3rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.lesoleillogofooter {
+    width: 30%;
+}
+
+
+.footer .logo-subtitle {
+
+    margin: 2rem 0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+.footer-line {
+    width: 15px;
+    height: 1px;
+    background: var(--text);
+    margin-top: 15px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE - TABLETS
+========================= */
+
+@media (max-width: 768px) {
+
+    /* HERO */
+
+    main {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .hero {
+        min-height: 285px;
+        padding: 25px 7%;
+    }
+
+    .hero-info {
+        font-size: 7px;
+        line-height: 1.7;
+        letter-spacing: 0.8px;
+    }
+
+    .hero-center {
+        padding-top: 2rem;
+        padding-bottom: 4rem;
+    }
+
+    .logo-script {
+        font-size: 55px;
+    }
+
+    .logo-name {
+        font-size: 75px;
+        letter-spacing: -3px;
+    }
+
+    .logo-subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
+        margin-top: 13px;
+    }
+
+
+    /* IMAGEM PRINCIPAL */
+
+    .main-image {
+        width: 100%;
+        height: 100%;
+    }
+
+    .main-image img {
+        width: 100%;
+    }
+
+
+    /* SEÇÕES */
+
+    .section {
+        padding: 30px 7%;
+    }
+
+
+    /* CONCEITO */
+
+    .concept {
+        min-height: auto;
+
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .concept-description {
+        font-size: 14px;
+    }
+
+    .concept-logo {
+        width: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 10px 0;
+    }
+
+    .concept-logo .logo-script {
+        font-size: 32px;
+    }
+
+    .concept-logo .logo-name {
+        font-size: 45px;
+    }
+
+
+    /* PALETA */
+
+    .colors {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-top: 25px;
+    }
+
+    .color-circle {
+        width: min(19vw, 75px);
+        height: min(19vw, 75px);
+        margin-bottom: 10px;
+    }
+
+    .color-name {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .color-code {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+
+    /* CONSTRUÇÃO */
+
+    .construction-grid {
+        gap: 15px;
+    }
+
+    .construction-item {
+        min-height: 120px;
+    }
+
+    .construction-guide {
+        width: 90%;
+        height: 85px;
+    }
+
+    .construction-word {
+        font-size: 30px;
+        letter-spacing: -1px;
+    }
+
+    .construction-symbol {
+        font-size: 60px;
+    }
+
+
+    /* IMAGEM SECUNDÁRIA */
+
+    .secondary-image {
+        height: 230px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        width: 100%;
+        padding: 3rem 0;
+    }
+
+    .lesoleillogofooter {
+        width: 50%;
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVIDADE - MOBILE
+========================= */
+
+@media (max-width: 380px) {
+
+    main {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .hero {
+        min-height: 255px;
+        padding: 20px 5%;
+    }
+
+    .hero-info {
+        font-size: 6px;
+    }
+
+    .logo-name {
+        font-size: 65px;
+    }
+
+    .logo-script {
+        font-size: 48px;
+    }
+
+    .main-image {
+        height: 260px;
+    }
+
+    .colors {
+        gap: 5px;
+    }
+
+    .color-circle {
+        width: 18vw;
+        height: 18vw;
+    }
+
+    .color-name {
+        font-size: 7px;
+    }
+
+    .construction-grid {
+        gap: 5px;
+    }
+
+    .construction-word {
+        font-size: 25px;
+    }
+
+    .construction-symbol {
+        font-size: 50px;
+    }
+
 }
