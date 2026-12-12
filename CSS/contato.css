@@ -140,6 +140,14 @@
     transform: scale(1.1);
 }
 
+.socials {
+    margin-bottom: 2rem;
+}
+
+.logo-subtitle {
+    color: white;
+}
+
 /* ===================================
    TABLET
 =================================== */
