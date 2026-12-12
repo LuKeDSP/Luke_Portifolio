@@ -184,7 +184,7 @@ main {
     align-items: center;
     gap: 12px;
     font-size: 10px;
-    margin-bottom: 2rem;
+    margin-bottom: 0.5rem;
 }
 
 .section-number span {
