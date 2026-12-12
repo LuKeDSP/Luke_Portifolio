@@ -71,7 +71,7 @@ main {
 
 
 /* =========================
-   SECTION 01 - HERO
+   SECTION - HERO
 ========================= */
 
 .hero {
@@ -143,7 +143,7 @@ main {
 
 
 /* =========================
-   SECTION 02 - IMAGEM PRINCIPAL
+   SECTION - IMAGEM PRINCIPAL
 ========================= */
 
 .image-placeholder {
@@ -176,7 +176,7 @@ main {
 ========================= */
 
 .section {
-    padding: 35px 5%;
+    padding: 2rem;
 }
 
 .section-number {
@@ -184,8 +184,7 @@ main {
     align-items: center;
     gap: 12px;
     font-size: 10px;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
+    margin-bottom: 2rem;
 }
 
 .section-number span {
@@ -203,7 +202,7 @@ main {
 
 
 /* =========================
-   SECTION 03 - CONCEITO
+   SECTION - CONCEITO
 ========================= */
 
 .concept {
@@ -241,7 +240,7 @@ main {
 
 
 /* =========================
-   SECTION 04 - PALETA
+   SECTION - PALETA
 ========================= */
 
 .palette {
@@ -304,7 +303,7 @@ main {
 
 
 /* =========================
-   SECTION 05 - CONSTRUÇÃO
+   SECTION - CONSTRUÇÃO
 ========================= */
 
 .construction {
@@ -353,7 +352,7 @@ main {
 
 
 /* =========================
-   SECTION 06 - TIPOGRAFIA
+   SECTION - TIPOGRAFIA
 ========================= */
 
 .typography {
@@ -378,32 +377,46 @@ main {
 }
 
 /* =========================
-   SECTION 07 - IMAGEM SECUNDÁRIA
+   SECTION - IMAGEM SECUNDÁRIA
 ========================= */
 
 .secondary-image {
     width: 100%;
-    margin: 0;
-    padding: 0;
     background: #E6D8BF;
 }
 
 .secondary-image .image-caption {
     width: 100%;
-    margin: 0;
-    padding: 0;
 }
 
 .secondary-image .image-caption img {
     display: block;
     width: 100%;
-    height: auto;
     max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
+/* =========================
+   SECTION - VIDEO
+========================= */
+
+.secondary-video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-caption video {
+    width: 100%;
+    height: auto;
+    display: block;
+    pointer-events: none;
+    user-select: none;
+}
 
 /* =========================
-   SECTION 08 - FOOTER
+   SECTION - FOOTER
 ========================= */
 
 .footer {
@@ -721,10 +734,6 @@ main {
 
 
     /* IMAGEM SECUNDÁRIA */
-
-    .secondary-image {
-        height: 230px;
-    }
 
 
     /* FOOTER */
