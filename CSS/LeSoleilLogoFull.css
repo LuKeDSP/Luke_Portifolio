@@ -321,41 +321,58 @@ main {
 .construction-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    /* gap: 50px; */
+    gap: 50px;
     align-items: center;
-    margin-top: 20px;
 }
 
 .construction-item {
-    min-height: 145px;
+    height: 7rem;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    position: relative;
+    /* position: relative; */
+}
+
+.construction-text {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* margin-bottom: 2rem; */
+}
+
+.construction-item svg {
+    height: 100%;
+    width: 100%;
+    fill:#2b363e;
+    margin: 1rem 0 3rem 0;
 }
 
 .construction-guide {
     width: 80%;
-    height: 110px;
-    border: 1px solid rgba(32, 42, 41, 0.10);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
+    height: 100%;
 }
 
 /* =========================
-   SECTION 06 - IMAGEM SECUNDÁRIA
+   SECTION 06 - TIPOGRAFIA
+========================= */
+
+.typography {
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+/* =========================
+   SECTION 07 - IMAGEM SECUNDÁRIA
 ========================= */
 
 .secondary-image {
     height: 300px;
 
-    background:
-        linear-gradient(135deg,
-            #D9D2C3,
-            #B4B8A7,
-            #E6D8BF);
+    background:#E6D8BF;
 }
 
 .secondary-image .image-caption {
@@ -366,7 +383,7 @@ main {
 
 
 /* =========================
-   SECTION 07 - FOOTER
+   SECTION 08 - FOOTER
 ========================= */
 
 .footer {
