@@ -1,18 +1,13 @@
-* {
+/* =========================
+   BASE E CONFIGURAÇÕES GERAIS
+========================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-}
-
-/* Chrome, Edge e Safari */
-::-webkit-scrollbar {
-    display: none;
-}
-
-/* Firefox */
-html {
-    scrollbar-width: none;
 }
 
 body {
@@ -20,29 +15,38 @@ body {
     flex-direction: column;
     align-items: center;
     background-color: #e3ddd6;
-    -ms-overflow-style: none;
+    color: #2b363e;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
+/* Mantém a apresentação minimalista sem ocultar a rolagem do conteúdo. */
 main {
-    width: min(70%, 1200px);
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #f7f3f0;
+    width: min(70%, 1200px);
     margin: 2rem 0;
+    overflow: hidden;
     border-radius: 20px;
+    background-color: #f7f3f0;
 }
 
 .container {
     width: 100%;
     max-width: 1440px;
-    margin: 0 auto;
+    margin-inline: auto;
 }
-
 
 /* =========================
    LOGOTIPO
 ========================= */
+
+.svg-sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
 
 .logo {
     display: flex;
@@ -52,14 +56,17 @@ main {
 }
 
 .lesoleillogo {
+    display: block;
+    width: 100%;
+    height: auto;
     fill: #2b363e;
 }
 
 .logo-script {
-    font-size: 75px;
-    line-height: 0.55;
     z-index: 2;
     margin-bottom: 2px;
+    font-size: 75px;
+    line-height: 0.55;
 }
 
 .logo-name {
@@ -69,70 +76,75 @@ main {
     line-height: 0.95;
 }
 
-
 /* =========================
-   SECTION - HERO
+   HERO
 ========================= */
 
 .hero {
-    width: 100%;
-    padding: 3rem 3rem 6rem 3rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    width: 100%;
+    padding: 3rem 3rem 6rem;
 }
 
 .hero-top {
     display: flex;
-    justify-content: space-between;
     align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
 }
 
 .hero-top a {
     color: inherit;
     text-decoration: none;
-    transition: 0.2s;
+    transition: transform 0.2s ease;
 }
 
 .hero-top a:hover {
-    scale: 1.04;
+    transform: scale(1.04);
 }
 
 .hero-info {
-    width: 7rem;
     display: flex;
-    justify-content: center;
     align-items: center;
-    background-color: #e7d8c3;
+    justify-content: center;
+    width: 7rem;
     padding: 1rem 1.5rem;
     border-radius: 50px;
-    transition: 0.2s;
+    background-color: #e7d8c3;
+    transition: background-color 0.2s ease;
+}
+
+.hero-info svg {
+    flex: 0 0 auto;
+    width: 1rem;
+    height: 1rem;
+}
+
+.hero-info span {
+    font-size: 15px;
+    font-weight: 400;
+    text-transform: uppercase;
 }
 
 .hero-info:hover {
     background-color: #c9c9c9;
 }
 
-.hero-info span {
-    font-size: 15px;
-    text-transform: uppercase;
-    font-weight: 400;
-}
-
 .right {
     font-size: 9px;
-    text-align: right;
     line-height: 1.8;
-    
+    text-align: right;
 }
 
 .hero-center {
     display: flex;
     align-items: center;
     justify-content: center;
-    text-align: center;
     padding-top: 2rem;
     padding-bottom: 4rem;
+    text-align: center;
 }
 
 .hero-line {
@@ -141,43 +153,41 @@ main {
     margin-top: 8px;
 }
 
-
 /* =========================
-   SECTION - IMAGEM PRINCIPAL
+   IMAGEM PRINCIPAL
 ========================= */
 
 .main-image {
     width: 100%;
-    overflow: hidden;
     margin-bottom: 3rem;
+    overflow: hidden;
 }
 
 .main-image img {
     display: block;
     width: 100%;
     height: auto;
-    object-fit: contain;
 }
 
-
 /* =========================
-   CONFIGURAÇÃO DAS SEÇÕES
+   SEÇÕES E TÍTULOS
 ========================= */
 
 .section {
+    width: 100%;
     padding: 2rem 2.5rem;
 }
 
 .section-title {
     margin: 0;
-    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    background-color: #e7e7e7;
     font-size: 15px;
+    font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
     white-space: nowrap;
-    background-color: #e7e7e7;
-    padding: 0.5rem 1.5rem;
-    border-radius: 50px;
 }
 
 .title-text {
@@ -185,27 +195,25 @@ main {
     align-items: center;
     justify-content: center;
     gap: 16px;
-    margin: 0 0 4rem 0;
+    margin-bottom: 4rem;
 }
 
 .line {
     flex: 1;
     height: 1px;
-    background: #e7e7e7;
+    background-color: #e7e7e7;
 }
 
-
-
 /* =========================
-   SECTION - CONCEITO
+   CONCEITO
 ========================= */
 
 .concept {
-    width: 100%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     gap: 30px;
+    width: 100%;
 }
 
 .concept-content {
@@ -213,15 +221,14 @@ main {
 }
 
 .concept-description {
+    max-width: 460px;
     font-size: 15px;
     line-height: 1.5;
     letter-spacing: 0.3px;
-    max-width: 460px;
 }
 
 .concept-logo {
-    width: 30%;
-    flex-shrink: 0;
+    flex: 0 0 30%;
 }
 
 .concept-logo .logo-script {
@@ -233,9 +240,8 @@ main {
     letter-spacing: -2px;
 }
 
-
 /* =========================
-   SECTION - PALETA
+   PALETA DE CORES
 ========================= */
 
 .palette {
@@ -246,9 +252,8 @@ main {
 
 .colors {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    /* gap: 25px; */
-
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
     margin-top: 25px;
 }
 
@@ -256,32 +261,22 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
+    min-width: 0;
     text-align: center;
 }
 
 .color-circle {
     width: 115px;
-    height: 115px;
-    border-radius: 50%;
+    max-width: 100%;
+    aspect-ratio: 1;
     margin-bottom: 15px;
+    border-radius: 50%;
 }
 
-.color-sand {
-    background: #e7d8c3;
-}
-
-.color-blue {
-    background: #6aabc4;
-}
-
-.color-green {
-    background: #6bc197;
-}
-
-.color-white {
-    background: white;
-    /* border: 1px solid #E0DFD7; */
-}
+.color-sand { background-color: #e7d8c3; }
+.color-blue { background-color: #6aabc4; }
+.color-green { background-color: #6bc197; }
+.color-white { background-color: #fff; }
 
 .color-name {
     font-size: 12px;
@@ -291,14 +286,13 @@ main {
 }
 
 .color-code {
+    margin-top: 7px;
     font-size: 11px;
     letter-spacing: 1px;
-    margin-top: 7px;
 }
 
-
 /* =========================
-   SECTION - CONSTRUÇÃO
+   CONSTRUÇÃO DA MARCA
 ========================= */
 
 .construction {
@@ -309,34 +303,26 @@ main {
 
 .construction-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 50px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px 50px;
     align-items: center;
 }
 
 .construction-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
     height: 7rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    /* position: relative; */
-}
-
-.construction-text {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    /* margin-bottom: 2rem; */
 }
 
 .construction-item svg {
-    height: 100%;
+    display: block;
     width: 100%;
-    fill:#2b363e;
-    margin: 1rem 0 3rem 0;
+    height: 100%;
+    margin: 0;
+    fill: #2b363e;
 }
 
 .construction-guide {
@@ -344,10 +330,18 @@ main {
     height: 100%;
 }
 
-
+.construction-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 7rem;
+    text-align: center;
+}
 
 /* =========================
-   SECTION - TIPOGRAFIA
+   TIPOGRAFIA
 ========================= */
 
 .typography {
@@ -358,51 +352,52 @@ main {
 
 .tipografia {
     display: flex;
-    justify-content: center;
     align-items: center;
-    margin: 3rem 0 2rem 0;     
+    justify-content: center;
     width: 100%;
+    margin: 3rem 0 2rem;
+}
+
+.fonte {
+    width: min(400px, 100%);
 }
 
 .fonte img {
     display: block;
-    max-width: 100%;
-    width: 400;
+    width: 100%;
     height: auto;
 }
 
 /* =========================
-   SECTION - IMAGEM SECUNDÁRIA
+   IMAGEM SECUNDÁRIA
 ========================= */
 
-.secondary-image {
-    width: 100%;
-    background: #E6D8BF;
-}
-
+.secondary-image,
 .secondary-image .image-caption {
     width: 100%;
+}
+
+.secondary-image {
+    background-color: #e6d8bf;
 }
 
 .secondary-image .image-caption img {
     display: block;
     width: 100%;
-    max-width: 100%;
     height: auto;
-    object-fit: contain;
 }
 
 /* =========================
-   SECTION - FOOTER
+   FOOTER E CONTATO
 ========================= */
 
 .footer {
-    width: 100%;
-    padding: 3rem 0;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    width: 100%;
+    padding: 3rem 0;
     text-align: center;
 }
 
@@ -410,171 +405,141 @@ main {
     width: 30%;
 }
 
-
 .footer .logo-subtitle {
-
+    max-width: 300px;
     margin: 2rem 0;
     font-size: 12px;
     letter-spacing: 3px;
     line-height: 1.8;
-    max-width: 300px;
 }
 
 .footer-line {
     width: 15px;
     height: 1px;
-    background: var(--text);
     margin-top: 15px;
+    background-color: currentColor;
 }
-
-/* ===================================
-   CONTACT
-=================================== */
 
 .contact {
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 100%;
     margin-bottom: 5rem;
     padding: 32px 0;
 }
 
 .contact-container {
-    max-width: 700px;
+    width: min(700px, 100%);
+    padding-inline: 1rem;
     text-align: center;
 }
 
 .section-tag {
     display: block;
-    font-size: 1rem;
-    letter-spacing: .3rem;
-    color: #6b7280;
     margin-top: 2rem;
+    color: #6b7280;
+    font-size: 1rem;
+    letter-spacing: 0.3rem;
 }
 
 .contact h2 {
     margin-top: 2rem;
+    color: #444;
     font-size: clamp(2rem, 5vw, 3rem);
-    color: #444444;
+    overflow-wrap: anywhere;
 }
 
 .contact p {
     margin: 1.5rem auto 3rem;
-    /* max-width: 500px; */
     color: #303030;
-    line-height: 1.8;
     font-size: 1.1rem;
+    line-height: 1.8;
 }
-
-/* ===================================
-   SOCIALS
-=================================== */
 
 .socials {
     display: flex;
-    justify-content: center;
     align-items: center;
-
-    gap: 1.5rem;
+    justify-content: center;
     flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
 }
 
 .socials a {
-    width: 6rem;
-    height: 6rem;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    border-radius: 50%;
-
-    background: #e7d8c3;
+    flex: 0 0 6rem;
+    width: 6rem;
+    height: 6rem;
     border: 1px solid rgba(255, 255, 255, 0.08);
-
-    backdrop-filter: blur(10px);
-
-    transition: all .3s ease;
-
+    border-radius: 50%;
+    background-color: #e7d8c3;
     text-decoration: none;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .socials a:hover {
     transform: translateY(-5px);
-
-    /* border-color: #00d9ff; */
-
-    /* box-shadow: 0 0 20px rgba(0, 217, 255, .15); */
 }
 
 #whats:hover {
     background-color: #05d10f;
-    box-shadow: 0 0 20px rgba(0, 217, 255, .15);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
 }
 
 #insta:hover {
     background-color: #d105c0;
-    box-shadow: 0 0 20px rgba(0, 217, 255, .15);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
 }
 
 #discord:hover {
     background-color: #1153e2;
-    box-shadow: 0 0 20px rgba(0, 217, 255, .15);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
 }
 
 #linkedin:hover {
     background-color: #00aeff;
-    box-shadow: 0 0 20px rgba(0, 217, 255, .15);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
 }
 
-/* ===================================
-   ICONES
-=================================== */
-
 .bticon {
-    width: 2.5rem;
-    height: 2.5rem;
-
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
 }
 
 .bticon img {
+    display: block;
     width: 100%;
     height: 100%;
-
     object-fit: contain;
-    display: block;
-
     filter: brightness(0) invert(1);
-
-    transition: .3s ease;
+    transition: transform 0.25s ease;
 }
 
 .socials a:hover .bticon img {
     transform: scale(1.1);
 }
 
-.socials {
-    margin-bottom: 2rem;
-}
-
 .logo-subtitle {
-    color: rgb(24, 24, 24);
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #181818;
 }
 
-
+.hero-top a:focus-visible,
+.socials a:focus-visible {
+    outline: 2px solid #2b363e;
+    outline-offset: 4px;
+}
 
 /* =========================
-   RESPONSIVIDADE - TABLETS
+   TABLETS
 ========================= */
 
 @media (max-width: 768px) {
-
-    /* HERO */
-
     main {
         width: 100%;
         margin: 0;
@@ -587,9 +552,16 @@ main {
     }
 
     .hero-info {
-        font-size: 7px;
-        line-height: 1.7;
-        letter-spacing: 0.8px;
+        width: auto;
+        padding: 0.8rem 1.2rem;
+    }
+
+    .hero-info span {
+        font-size: 12px;
+    }
+
+    .right {
+        font-size: 8px;
     }
 
     .hero-center {
@@ -597,38 +569,37 @@ main {
         padding-bottom: 4rem;
     }
 
+    .logo {
+        width: min(85%, 560px);
+    }
+
     .logo-script {
-        font-size: 55px;
+        font-size: clamp(38px, 7vw, 55px);
     }
 
     .logo-name {
-        font-size: 75px;
+        font-size: clamp(50px, 10vw, 75px);
         letter-spacing: -3px;
     }
 
-    
-
-
-    /* IMAGEM PRINCIPAL */
-
     .main-image {
-        width: 100%;
-        height: 100%;
+        height: auto;
     }
-
-    .main-image img {
-        width: 100%;
-    }
-
-
-    /* SEÇÕES */
 
     .section {
         padding: 2rem;
     }
 
+    .title-text {
+        gap: 12px;
+        margin-bottom: 3rem;
+    }
 
-    /* CONCEITO */
+    .section-title {
+        padding-inline: 1.1rem;
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
 
     .concept {
         min-height: auto;
@@ -637,18 +608,25 @@ main {
         gap: 30px;
     }
 
+    .concept-content,
+    .concept-description {
+        width: 100%;
+        max-width: none;
+    }
+
     .concept-description {
         font-size: 14px;
     }
 
     .concept-logo {
-        width: 100%;
-
         display: flex;
-        align-items: center;
         justify-content: center;
-
+        width: 100%;
         padding: 10px 0;
+    }
+
+    .concept-logo .logo {
+        width: min(70%, 380px);
     }
 
     .concept-logo .logo-script {
@@ -659,18 +637,14 @@ main {
         font-size: 45px;
     }
 
-
-    /* PALETA */
-
     .colors {
-        grid-template-columns: repeat(4, 1fr);
-        /* gap: 10px; */
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
         margin-top: 2rem;
     }
 
     .color-circle {
         width: min(19vw, 75px);
-        height: min(19vw, 75px);
         margin-bottom: 1rem;
     }
 
@@ -684,15 +658,12 @@ main {
         letter-spacing: 0;
     }
 
-
-    /* CONSTRUÇÃO */
-
     .construction-grid {
-        gap: 15px;
+        gap: 20px 15px;
     }
 
     .construction-item {
-        min-height: 120px;
+        height: 120px;
     }
 
     .construction-guide {
@@ -700,23 +671,12 @@ main {
         height: 85px;
     }
 
-    .construction-word {
-        font-size: 30px;
-        letter-spacing: -1px;
+    .construction-text {
+        min-height: 90px;
+        font-size: 14px;
     }
-
-    .construction-symbol {
-        font-size: 60px;
-    }
-
-
-    /* IMAGEM SECUNDÁRIA */
-
-
-    /* FOOTER */
 
     .footer {
-        width: 100%;
         padding: 3rem 0;
     }
 
@@ -725,6 +685,7 @@ main {
     }
 
     .contact {
+        margin-bottom: 3rem;
         padding: 3rem 1.5rem;
     }
 
@@ -733,6 +694,7 @@ main {
     }
 
     .socials a {
+        flex-basis: 60px;
         width: 60px;
         height: 60px;
     }
@@ -741,60 +703,177 @@ main {
         width: 24px;
         height: 24px;
     }
-
 }
-
-
-
-@media (max-width: 480px) {
-
-    .contact h2 {
-        font-size: 2.2rem;
-    }
-
-    .socials a {
-        width: 55px;
-        height: 55px;
-    }
-
-    .bticon {
-        width: 22px;
-        height: 22px;
-    }
-}
-
 
 /* =========================
-   RESPONSIVIDADE - MOBILE
+   CELULARES
 ========================= */
 
-@media (max-width: 380px) {
-
-    main {
-        width: 100%;
-        margin: 0;
-        border-radius: 0;
-    }
-
+@media (max-width: 480px) {
     .hero {
         min-height: 255px;
         padding: 20px 5%;
     }
 
     .hero-info {
+        padding: 0.65rem 0.9rem;
+    }
+
+    .hero-info span {
+        font-size: 10px;
+    }
+
+    .right {
+        font-size: 7px;
+    }
+
+    .hero-center {
+        padding-top: 1.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .logo {
+        width: 90%;
+    }
+
+    .logo-name {
+        font-size: clamp(42px, 12vw, 62px);
+        letter-spacing: -2px;
+    }
+
+    .logo-script {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .section {
+        padding: 2rem 5%;
+    }
+
+    .title-text {
+        gap: 8px;
+        margin-bottom: 2.5rem;
+    }
+
+    .section-title {
+        padding: 0.45rem 0.9rem;
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .concept-logo .logo {
+        width: 85%;
+    }
+
+    .concept-logo .logo-script {
+        font-size: 28px;
+    }
+
+    .concept-logo .logo-name {
+        font-size: 40px;
+    }
+
+    .colors {
+        gap: 8px;
+    }
+
+    .color-circle {
+        width: min(18vw, 65px);
+    }
+
+    .color-name,
+    .color-code {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+    .construction-grid {
+        gap: 12px 8px;
+    }
+
+    .construction-item {
+        height: 95px;
+    }
+
+    .construction-guide {
+        width: 95%;
+        height: 70px;
+    }
+
+    .construction-text {
+        min-height: 75px;
+        font-size: 12px;
+    }
+
+    .contact {
+        padding: 2.5rem 5%;
+    }
+
+    .contact-container {
+        padding-inline: 0;
+    }
+
+    .contact h2 {
+        font-size: clamp(1.7rem, 8vw, 2.2rem);
+    }
+
+    .contact p {
+        font-size: 1rem;
+    }
+
+    .socials {
+        gap: 12px;
+    }
+
+    .socials a {
+        flex-basis: 50px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .bticon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .lesoleillogofooter {
+        width: 60%;
+    }
+}
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+
+@media (max-width: 380px) {
+    .hero {
+        min-height: 235px;
+        padding: 18px 4%;
+    }
+
+    .hero-info {
+        padding: 0.55rem 0.75rem;
+    }
+
+    .hero-info span {
+        font-size: 9px;
+    }
+
+    .right {
         font-size: 6px;
     }
 
     .logo-name {
-        font-size: 65px;
+        font-size: clamp(38px, 12vw, 48px);
+        letter-spacing: -1.5px;
     }
 
     .logo-script {
-        font-size: 48px;
+        font-size: 36px;
     }
 
-    .main-image {
-        height: 260px;
+    .section-title {
+        font-size: 10px;
+        padding-inline: 0.7rem;
     }
 
     .colors {
@@ -802,24 +881,44 @@ main {
     }
 
     .color-circle {
-        width: 18vw;
-        height: 18vw;
+        width: 17vw;
     }
 
-    .color-name {
-        font-size: 7px;
+    .color-name,
+    .color-code {
+        font-size: 6px;
     }
 
     .construction-grid {
-        gap: 5px;
+        gap: 8px 5px;
     }
 
-    .construction-word {
-        font-size: 25px;
+    .construction-item {
+        height: 85px;
     }
 
-    .construction-symbol {
-        font-size: 50px;
+    .construction-guide {
+        height: 60px;
     }
 
+    .construction-text {
+        min-height: 65px;
+        font-size: 10px;
+    }
+
+    .contact h2 {
+        font-size: 1.65rem;
+    }
+}
+
+/* Respeita quem prefere movimento reduzido. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }
