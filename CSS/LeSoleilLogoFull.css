@@ -118,8 +118,9 @@ main {
 
 .hero-info svg {
     flex: 0 0 auto;
-    width: 1rem;
-    height: 1rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-right: 0.2rem;
 }
 
 .hero-info span {

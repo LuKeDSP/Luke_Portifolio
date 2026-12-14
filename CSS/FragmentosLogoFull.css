@@ -1,0 +1,926 @@
+/* =========================
+   BASE E CONFIGURAÇÕES GERAIS
+========================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #35281F;
+    color: #333333;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Mantém a apresentação minimalista sem ocultar a rolagem do conteúdo. */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(70%, 1200px);
+    margin: 2rem 0;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #faf3ed;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+}
+
+/* =========================
+   LOGOTIPO
+========================= */
+
+.svg-sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+}
+
+.lesoleillogo {
+    display: block;
+    width: 100%;
+    height: auto;
+    fill: #333333;
+}
+
+.logo-script {
+    z-index: 2;
+    margin-bottom: 2px;
+    font-size: 75px;
+    line-height: 0.55;
+}
+
+.logo-name {
+    font-size: clamp(65px, 8vw, 118px);
+    font-weight: 400;
+    letter-spacing: -5px;
+    line-height: 0.95;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    padding: 3rem 3rem 6rem;
+}
+
+.hero-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.hero-top a {
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.hero-top a:hover {
+    transform: scale(1.04);
+}
+
+.hero-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 7rem;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    background-color: #7F461B;
+    color: white;
+    transition: background-color 0.2s ease;
+}
+
+.hero-info svg {
+    flex: 0 0 auto;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-right: 0.2rem;
+}
+
+.hero-info span {
+    font-size: 15px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.hero-info:hover {
+    background-color: #35281F;
+}
+
+.right {
+    font-size: 9px;
+    line-height: 1.8;
+    text-align: right;
+}
+
+.hero-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+    text-align: center;
+}
+
+.hero-line {
+    width: 15px;
+    height: 1px;
+    margin-top: 8px;
+}
+
+/* =========================
+   IMAGEM PRINCIPAL
+========================= */
+
+.main-image {
+    width: 100%;
+    margin-bottom: 3rem;
+    overflow: hidden;
+}
+
+.main-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* =========================
+   SEÇÕES E TÍTULOS
+========================= */
+
+.section {
+    width: 100%;
+    padding: 2rem 2.5rem;
+}
+
+.section-title {
+    margin: 0;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    background-color: #e7e7e7;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.title-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 4rem;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background-color: #e7e7e7;
+}
+
+/* =========================
+   CONCEITO
+========================= */
+
+.concept {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+}
+
+.concept-content {
+    max-width: 520px;
+}
+
+.concept-description {
+    max-width: 460px;
+    font-size: 15px;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+}
+
+.concept-logo {
+    flex: 0 0 30%;
+}
+
+.concept-logo .logo-script {
+    font-size: 35px;
+}
+
+.concept-logo .logo-name {
+    font-size: 47px;
+    letter-spacing: -2px;
+}
+
+/* =========================
+   PALETA DE CORES
+========================= */
+
+.palette {
+    width: 100%;
+    padding-top: 35px;
+    padding-bottom: 45px;
+}
+
+.colors {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 25px;
+}
+
+.color-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    text-align: center;
+}
+
+.color-circle {
+    width: 115px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    margin-bottom: 15px;
+    border-radius: 50%;
+}
+
+.color-sand { background-color: #35281F; }
+.color-blue { background-color: #7f461b; }
+.color-green { background-color: #ffe7d7; }
+.color-white { background-color: #bfbfbf; }
+
+.color-name {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.color-code {
+    margin-top: 7px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   CONSTRUÇÃO DA MARCA
+========================= */
+
+.construction {
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.construction-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 50px;
+    align-items: center;
+}
+
+.construction-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    height: 7rem;
+}
+
+.construction-item svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    fill: #333333;
+}
+
+.construction-guide {
+    width: 80%;
+    height: 100%;
+}
+
+.construction-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 7rem;
+    text-align: center;
+}
+
+/* =========================
+   TIPOGRAFIA
+========================= */
+
+.typography {
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.tipografia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 3rem 0 2rem;
+}
+
+.fonte {
+    width: min(400px, 100%);
+}
+
+.fonte img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* =========================
+   IMAGEM SECUNDÁRIA
+========================= */
+
+.secondary-image,
+.secondary-image .image-caption {
+    width: 100%;
+}
+
+.secondary-image {
+    background-color: #e6d8bf;
+}
+
+.secondary-image .image-caption img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* =========================
+   FOOTER E CONTATO
+========================= */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.lesoleillogofooter {
+    width: 30%;
+}
+
+.footer .logo-subtitle {
+    max-width: 300px;
+    margin: 2rem 0;
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+}
+
+.footer-line {
+    width: 15px;
+    height: 1px;
+    margin-top: 15px;
+    background-color: currentColor;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 5rem;
+    padding: 32px 0;
+}
+
+.contact-container {
+    width: min(700px, 100%);
+    padding-inline: 1rem;
+    text-align: center;
+}
+
+.section-tag {
+    display: block;
+    margin-top: 2rem;
+    color: #6b7280;
+    font-size: 1rem;
+    letter-spacing: 0.3rem;
+}
+
+.contact h2 {
+    margin-top: 2rem;
+    color: #444;
+    font-size: clamp(2rem, 5vw, 3rem);
+    overflow-wrap: anywhere;
+}
+
+.contact p {
+    margin: 1.5rem auto 3rem;
+    color: #303030;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 6rem;
+    width: 6rem;
+    height: 6rem;
+    border: 1px solid #ffffff14;
+    border-radius: 50%;
+    background-color: #7F461B;
+    text-decoration: none;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.socials a:hover {
+    transform: translateY(-5px);
+}
+
+#whats:hover {
+    background-color: #05d10f;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+#insta:hover {
+    background-color: #d105c0;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+#discord:hover {
+    background-color: #1153e2;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+#linkedin:hover {
+    background-color: #00aeff;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+.bticon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.bticon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: transform 0.25s ease;
+}
+
+.socials a:hover .bticon img {
+    transform: scale(1.1);
+}
+
+.logo-subtitle {
+    color: #181818;
+}
+
+.hero-top a:focus-visible,
+.socials a:focus-visible {
+    outline: 2px solid #2b363e;
+    outline-offset: 4px;
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 768px) {
+    main {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .hero {
+        min-height: 285px;
+        padding: 25px 7%;
+    }
+
+    .hero-info {
+        width: auto;
+        padding: 0.8rem 1.2rem;
+    }
+
+    .hero-info span {
+        font-size: 12px;
+    }
+
+    .right {
+        font-size: 8px;
+    }
+
+    .hero-center {
+        padding-top: 2rem;
+        padding-bottom: 4rem;
+    }
+
+    .logo {
+        width: min(85%, 560px);
+    }
+
+    .logo-script {
+        font-size: clamp(38px, 7vw, 55px);
+    }
+
+    .logo-name {
+        font-size: clamp(50px, 10vw, 75px);
+        letter-spacing: -3px;
+    }
+
+    .main-image {
+        height: auto;
+    }
+
+    .section {
+        padding: 2rem;
+    }
+
+    .title-text {
+        gap: 12px;
+        margin-bottom: 3rem;
+    }
+
+    .section-title {
+        padding-inline: 1.1rem;
+        font-size: 13px;
+        letter-spacing: 1.5px;
+    }
+
+    .concept {
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .concept-content,
+    .concept-description {
+        width: 100%;
+        max-width: none;
+    }
+
+    .concept-description {
+        font-size: 14px;
+    }
+
+    .concept-logo {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .concept-logo .logo {
+        width: min(70%, 380px);
+    }
+
+    .concept-logo .logo-script {
+        font-size: 32px;
+    }
+
+    .concept-logo .logo-name {
+        font-size: 45px;
+    }
+
+    .colors {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 2rem;
+    }
+
+    .color-circle {
+        width: min(19vw, 75px);
+        margin-bottom: 1rem;
+    }
+
+    .color-name {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .color-code {
+        font-size: 8px;
+        letter-spacing: 0;
+    }
+
+    .construction-grid {
+        gap: 20px 15px;
+    }
+
+    .construction-item {
+        height: 120px;
+    }
+
+    .construction-guide {
+        width: 90%;
+        height: 85px;
+    }
+
+    .construction-text {
+        min-height: 90px;
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 3rem 0;
+    }
+
+    .lesoleillogofooter {
+        width: 50%;
+    }
+
+    .contact {
+        margin-bottom: 3rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .socials {
+        gap: 1rem;
+    }
+
+    .socials a {
+        flex-basis: 60px;
+        width: 60px;
+        height: 60px;
+    }
+
+    .bticon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 480px) {
+    .hero {
+        min-height: 255px;
+        padding: 20px 5%;
+    }
+
+    .hero-info {
+        padding: 0.65rem 0.9rem;
+    }
+
+    .hero-info span {
+        font-size: 10px;
+    }
+
+    .right {
+        font-size: 7px;
+    }
+
+    .hero-center {
+        padding-top: 1.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .logo {
+        width: 90%;
+    }
+
+    .logo-name {
+        font-size: clamp(42px, 12vw, 62px);
+        letter-spacing: -2px;
+    }
+
+    .logo-script {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .section {
+        padding: 2rem 5%;
+    }
+
+    .title-text {
+        gap: 8px;
+        margin-bottom: 2.5rem;
+    }
+
+    .section-title {
+        padding: 0.45rem 0.9rem;
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .concept-logo .logo {
+        width: 85%;
+    }
+
+    .concept-logo .logo-script {
+        font-size: 28px;
+    }
+
+    .concept-logo .logo-name {
+        font-size: 40px;
+    }
+
+    .colors {
+        gap: 8px;
+    }
+
+    .color-circle {
+        width: min(18vw, 65px);
+    }
+
+    .color-name,
+    .color-code {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+    .construction-grid {
+        gap: 12px 8px;
+    }
+
+    .construction-item {
+        height: 95px;
+    }
+
+    .construction-guide {
+        width: 95%;
+        height: 70px;
+    }
+
+    .construction-text {
+        min-height: 75px;
+        font-size: 12px;
+    }
+
+    .contact {
+        padding: 2.5rem 5%;
+    }
+
+    .contact-container {
+        padding-inline: 0;
+    }
+
+    .contact h2 {
+        font-size: clamp(1.7rem, 8vw, 2.2rem);
+    }
+
+    .contact p {
+        font-size: 1rem;
+    }
+
+    .socials {
+        gap: 12px;
+    }
+
+    .socials a {
+        flex-basis: 50px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .bticon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .lesoleillogofooter {
+        width: 60%;
+    }
+}
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+
+@media (max-width: 380px) {
+    .hero {
+        min-height: 235px;
+        padding: 18px 4%;
+    }
+
+    .hero-info {
+        padding: 0.55rem 0.75rem;
+    }
+
+    .hero-info span {
+        font-size: 9px;
+    }
+
+    .right {
+        font-size: 6px;
+    }
+
+    .logo-name {
+        font-size: clamp(38px, 12vw, 48px);
+        letter-spacing: -1.5px;
+    }
+
+    .logo-script {
+        font-size: 36px;
+    }
+
+    .section-title {
+        font-size: 10px;
+        padding-inline: 0.7rem;
+    }
+
+    .colors {
+        gap: 5px;
+    }
+
+    .color-circle {
+        width: 17vw;
+    }
+
+    .color-name,
+    .color-code {
+        font-size: 6px;
+    }
+
+    .construction-grid {
+        gap: 8px 5px;
+    }
+
+    .construction-item {
+        height: 85px;
+    }
+
+    .construction-guide {
+        height: 60px;
+    }
+
+    .construction-text {
+        min-height: 65px;
+        font-size: 10px;
+    }
+
+    .contact h2 {
+        font-size: 1.65rem;
+    }
+}
+
+/* Respeita quem prefere movimento reduzido. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
