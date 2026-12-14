@@ -274,10 +274,21 @@ main {
     border-radius: 50%;
 }
 
-.color-sand { background-color: #e7d8c3; }
-.color-blue { background-color: #6aabc4; }
-.color-green { background-color: #6bc197; }
-.color-white { background-color: #fff; }
+.color-sand {
+    background-color: #e7d8c3;
+}
+
+.color-blue {
+    background-color: #6aabc4;
+}
+
+.color-green {
+    background-color: #6bc197;
+}
+
+.color-white {
+    background-color: #fff;
+}
 
 .color-name {
     font-size: 12px;
@@ -344,6 +355,12 @@ main {
 /* =========================
    TIPOGRAFIA
 ========================= */
+
+.fonte {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 .typography {
     width: 100%;
@@ -805,6 +822,12 @@ main {
         font-size: 12px;
     }
 
+    .fonte img {
+        display: block;
+        width: 70%;
+        height: auto;
+    }
+
     .contact {
         padding: 2.5rem 5%;
     }
@@ -914,6 +937,7 @@ main {
 
 /* Respeita quem prefere movimento reduzido. */
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
